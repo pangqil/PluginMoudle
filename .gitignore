@@ -1,0 +1,24 @@
+# Unreal generated folders
+Binaries/
+DerivedDataCache/
+Intermediate/
+Saved/
+
+# Plugin generated folders
+Plugins/*/Binaries/
+Plugins/*/Intermediate/
+
+# IDE/user files
+.vs/
+.idea/
+*.suo
+*.user
+
+# Build products and debug symbols
+*.dll
+*.exe
+*.exp
+*.lib
+*.pdb
+*.obj
+*.pch
